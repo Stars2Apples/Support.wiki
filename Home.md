@@ -1,3 +1,3 @@
-Welcome to the Stars2Apples wiki!
+# Welcome to the Stars2Apples wiki!
 
-Just testing stuff right now
+👷‍♂️ Just testing stuff right now. 👷‍♂️
