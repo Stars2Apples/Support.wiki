@@ -14,20 +14,20 @@ Stars 2 Apples helps online ESL teachers stay organized and helps engage student
 ## Tutorial Table of Contents
 
 * Rewards
+  * Types
+    * Find a Star
+    * Picture Prizes
+    * Teacher vs. Student
+    * Make a Scene
+    * Matching Game
+    * Picture Reveal
+    * Tic Tac Toe
+    * Physical
   * Using rewards
-    * reward types
-      * Find a Star
-      * Picture Prizes
-      * Teacher vs. Student
-      * Make a Scene
-      * Matching Game
-      * Picture Reveal
-      * Tic Tac Toe
-      * Physical
   * Making rewards
 * Props
   * Using props
-  * Downloading props
+  * Making props
   * Downloading new rewards
 * Schedule
 * Students
