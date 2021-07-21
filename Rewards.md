@@ -16,13 +16,13 @@ At a time in the lesson of your choosing, you can allow the student to choose on
 
 Find a Star Rewards vary in how many images are laid out in the grid and how many stars each one has, but there cannot be more than 25 images, and there are usually 5 stars to find.
 
-### Picture Prizes
-### Teacher vs. Student
-### Make a Scene
-### Matching Game
-### Picture Reveal
-### Tic Tac Toe
-### Physical
+### ⭐️ Picture Prizes
+### ⭐️ Teacher vs. Student
+### ⭐️ Make a Scene
+### ⭐️ Matching Game
+### ⭐️ Picture Reveal
+### ⭐️ Tic Tac Toe
+### ⭐️ Physical
 
 ## How to use Rewards
 
