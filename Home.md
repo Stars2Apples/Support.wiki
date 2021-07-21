@@ -13,7 +13,7 @@ Stars 2 Apples helps online ESL teachers stay organized and helps engage student
 
 ## Tutorial Table of Contents
 
-* Rewards
+* [Rewards](https://github.com/Stars2Apples/Stars2Apples/wiki/Rewards)
   * Types
     * Find a Star
     * Picture Prizes
