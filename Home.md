@@ -11,16 +11,7 @@ Stars 2 Apples helps online ESL teachers stay organized and helps engage student
 * KEEP A SCHEDULE -- Prepare for your classes by selecting what reward and props you want to use for each of your upcoming classes.
 * ADD STUDENTS -- Add your students to the app to keep track of what rewards you use for them and any interests they have.
 
-
-
-
-
-//////////
-
-
-Considering:
-
-* About
+## Table of Contents
 * Tutorial
   * Rewards
     * Using rewards
