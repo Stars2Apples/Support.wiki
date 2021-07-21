@@ -11,26 +11,28 @@ Stars 2 Apples helps online ESL teachers stay organized and helps engage student
 * KEEP A SCHEDULE -- Prepare for your classes by selecting what reward and props you want to use for each of your upcoming classes.
 * ADD STUDENTS -- Add your students to the app to keep track of what rewards you use for them and any interests they have.
 
-## Table of Contents
-* Tutorial
-  * Rewards
-    * Using rewards
-      * reward types
-        * Find a Star
-        * Picture Prizes
-        * Teacher vs. Student
-        * Make a Scene
-        * Matching Game
-        * Picture Reveal
-        * Tic Tac Toe
-        * Physical
-    * Making rewards
-  * Props
-    * Using props
-    * Downloading props
-    * Downloading new rewards
-  * Schedule
-  * Students
-* FAQs
-  * Download multiple times on diff devices / pay again?
-  * Data carrying over from phone to phone
+## Tutorial Table of Contents
+
+* Rewards
+  * Using rewards
+    * reward types
+      * Find a Star
+      * Picture Prizes
+      * Teacher vs. Student
+      * Make a Scene
+      * Matching Game
+      * Picture Reveal
+      * Tic Tac Toe
+      * Physical
+  * Making rewards
+* Props
+  * Using props
+  * Downloading props
+  * Downloading new rewards
+* Schedule
+* Students
+
+## FAQs
+
+* Download multiple times on diff devices / pay again?
+* Data carrying over from phone to phone
