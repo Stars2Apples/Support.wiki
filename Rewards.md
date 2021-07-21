@@ -1,4 +1,4 @@
-# Rewards
+# ⭐️ Rewards ⭐️
 
 Rewards are little activities that help keep your student engaged during a lesson. They vary in type, so how you use them is up to you!
 
@@ -6,7 +6,7 @@ Different Rewards will appeal to different students based on what their needs, i
 
 ## Reward Types
 
-### Find a Star
+### ⭐️ Find a Star
 
 Find a Star Rewards are like a little treasure hunt. The goal is to find all 5 Stars!
 
