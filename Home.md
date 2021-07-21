@@ -28,9 +28,12 @@ Stars 2 Apples helps online ESL teachers stay organized and helps engage student
 * Props
   * Using props
   * Making props
-  * Downloading new rewards
 * Schedule
+  * Using class times
+  * Making class times
 * Students
+  * Using students
+  * Making students
 
 ## FAQs
 
