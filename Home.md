@@ -1,6 +1,17 @@
 # Welcome to the Stars2Apples wiki!
 
+/Users/ianclawson/Desktop/S2A_Logo.png
+
 👷‍♂️ Just testing stuff right now. Expect more here in the future! 👷‍♂️
+
+
+Stars 2 Apples helps online ESL teachers stay organized and helps engage students with exciting rewards and props
+
+
+//////////
+
+
+
 
 Considering:
 
