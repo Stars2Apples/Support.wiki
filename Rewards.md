@@ -22,7 +22,7 @@ FAS vary in how many images are laid out in the grid and how many stars each one
 
 ### ⭐️ Picture Prizes (PP)
 
-"Picture Prize" Rewards (or "PP" Rewards) are another grid-based reward, with the only major difference fro FAS being that PP Rewards do not have any stars to find. The fun comes from simply turning over the covers to see what's underneath! You can think of this being similar to "collecting" items as a lesson progresses, which motivates the student to return to Stars 2 Apples to earn/collect every image in the set.
+"Picture Prize" Rewards (or "PP" Rewards) are another grid-based reward, with the only major difference from FAS being that PP Rewards do not have any stars to find. The fun comes from simply turning over the covers to see what's underneath! You can think of this being similar to "collecting" items as a lesson progresses, which motivates the student to return to Stars 2 Apples to earn/collect every image in the set.
 
 ![fruit-pp](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/reward-pp-fruit.gif)
 
