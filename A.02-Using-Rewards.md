@@ -74,3 +74,5 @@ If you want to open a Prop mid-lesson but don't want to lose progress in the Rew
 As a bonus, if you use the scheduling feature, then it allows you to bundle Props together with the lesson, so that you can access those Props more quickly from the Rewards screen at any time:
 
 ![Props from Class Screen](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/rewards-screen-9.gif)
+
+For more information on Schedules, see the [Schedules Page.](tbd)
