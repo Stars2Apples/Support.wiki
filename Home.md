@@ -23,17 +23,17 @@ The following tutorial breaks down each section even further.
 ## Tutorial Table of Contents
 
 * [Rewards](A.01-Rewards)
+  * [Using Rewards](A.02-Using-Rewards)
+  * [Making Rewards](A.03-Making-Rewards)
   * [Types](A.02-Reward-Types)
-    * [Find a Star](A.02-Reward-Types#find-a-star-fas)
-    * [Picture Prizes](A.02-Reward-Types#picture-prizes-pp)
-    * [Teacher vs. Student](A.02-Reward-Types#teacher-vs-student-tvs)
-    * [Make a Scene](A.02-Reward-Types#make-a-scene)
-    * [Matching Game](A.02-Reward-Types#matching-game)
-    * [Picture Reveal](A.02-Reward-Types#picture-reveal)
-    * [Tic Tac Toe](A.02-Reward-Types#tic-tac-toe)
-    * [Physical](A.02-Reward-Types#physical)
-  * [Using Rewards](A.03-Using-Rewards)
-  * [Making Rewards](A.04-Making-Rewards)
+    * [Find a Star](A.04-Reward-Types#find-a-star-fas)
+    * [Picture Prizes](A.04-Reward-Types#picture-prizes-pp)
+    * [Teacher vs. Student](A.04-Reward-Types#teacher-vs-student-tvs)
+    * [Make a Scene](A.04-Reward-Types#make-a-scene)
+    * [Matching Game](A.04-Reward-Types#matching-game)
+    * [Picture Reveal](A.04-Reward-Types#picture-reveal)
+    * [Tic Tac Toe](A.04-Reward-Types#tic-tac-toe)
+    * [Physical](A.04-Reward-Types#physical)
 * Props
   * Using props
   * Making props
