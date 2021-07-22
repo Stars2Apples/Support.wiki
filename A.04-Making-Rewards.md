@@ -28,6 +28,7 @@ From here, you can begin filling out information by section:
 ## Per-Template Customization
 
 The remaining sections are for customizing the experience of your reward, and are specific to the Template Type:
+
 ⭐️ Find a Star ⭐️
 - Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns.
 - Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
