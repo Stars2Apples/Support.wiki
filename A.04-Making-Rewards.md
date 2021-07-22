@@ -23,7 +23,22 @@ From here, you can begin filling out information by section:
 - Thumbnail
    - For ease of use in identifying your Reward later, you need a Thumbnail. You can either take a "picture" of your Reward to use as the thumbnail within the Thumbnail Editor, or you can upload your own image instead. 
 
+The remaining sections are for customizing the experience of your reward, and are specific to the Template Type:
+* Find a Star
+   - Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns.
+   - Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
+   - Randomize images: if you turn this on, each time you open the reward, the stars and images behind the covers will be in a different spot. If you leave this off, your images will be in the same spot each time you open the reward. (Note: covers will not be affected if this option is on or off.)
+* Picture Prizes
+* Teacher vs. Student
+* Make a Scene
+* Matching Game
+* Picture Reveal
+* Tic Tac Toe
+* Physical
+
 _**Important Notes:**_ 
 - The sections other than "Info", "Identity", and "Thumbnail" are specific to the Template Type that you are using, so pay special attention to which Template Type you are using! (see [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types) for more information)
 - If you are ever lost or confused during the creation process, press on the "i" icon next to each Section header for a breakdown of what that section is for and how to use it.
 - Every field required to create a Reward is marked with a red _**(required)**_, so it's easy to spot your next piece of required information.
+
+
