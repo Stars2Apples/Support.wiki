@@ -43,6 +43,7 @@ The following tutorial breaks down each section even further.
 * Students
   * Using students
   * Making students
+* Settings
 
 ## FAQs
 
