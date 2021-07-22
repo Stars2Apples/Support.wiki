@@ -6,9 +6,6 @@ Different Rewards will appeal to different students based on what their needs, i
 
 ## Reward Types
 
-
-***
-
 ### ⭐️ Find a Star (FAS)
 
 Find a Star Rewards (or "FAS" Rewards) are the most common type of Reward. They are like a little treasure hunt. The goal is to find all 5 Stars.
@@ -22,7 +19,7 @@ At a time in the lesson of your choosing, you can allow the student to choose on
 FAS vary in how many images are laid out in the grid and how many stars each one has, but there cannot be more than 25 images, and there are usually 5 stars to find.
 
 ![farm-fas](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/reward-fas-farm.gif)
-
+***
 ### ⭐️ Picture Prizes (PP)
 
 "Picture Prize" Rewards (or "PP" Rewards) are another grid-based reward, with the only major difference from FAS being that PP Rewards do not have any stars to find. The fun comes from simply turning over the covers to see what's underneath! You can think of this being similar to "collecting" items as a lesson progresses, which motivates the student to return to Stars 2 Apples to earn/collect every image in the set.
