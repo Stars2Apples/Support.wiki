@@ -32,7 +32,7 @@ The following tutorial breaks down each section even further.
     * [Picture Reveal](01.02:-Reward-Types#picture-reveal)
     * [Tic Tac Toe](01.02:-Reward-Types#tic-tac-toe)
     * [Physical](01.02:-Reward-Types#physical)
-  * [How to use Rewards](01.03:-How-to-Use-Rewards)
+  * sdsfdfs
   * Making rewards
 * Props
   * Using props
