@@ -20,7 +20,7 @@ If there too many Props in a single category for the Props screen to display, yo
 
 ![Props Categories View](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/props-screen-2.gif)
 
-### From a Reward
+### From a Reward (also seen in [Using Rewards](A.02-Using-Rewards#embedded-props))
 
 If you want to open a Prop mid-lesson but don't want to lose progress in the Reward, then you can press the Props icon (near the top-left corner of the screen) to access all of your props without losing context. 
 
