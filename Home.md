@@ -22,7 +22,7 @@ The following tutorial breaks down each section even further.
 
 ## Tutorial Table of Contents
 
-* [Rewards](A.01Rewards)
+* [Rewards](A.01 Rewards)
   * [Types](wiki/01.02:-Reward-Types)
     * [Find a Star](wiki/01.02:-Reward-Types#find-a-star-fas)
     * [Picture Prizes](wiki/01.02:-Reward-Types#picture-prizes-pp)
