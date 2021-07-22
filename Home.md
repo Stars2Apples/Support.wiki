@@ -34,16 +34,16 @@ The following tutorial breaks down each section even further.
     * [Picture Reveal](A.04-Reward-Types#picture-reveal)
     * [Tic Tac Toe](A.04-Reward-Types#tic-tac-toe)
     * [Physical](A.04-Reward-Types#physical)
-* Props
-  * Using props
-  * Making props
-* Schedule
-  * Using class times
-  * Making class times
-* Students
-  * Using students
-  * Making students
-* Settings
+* [Props](B.01-Props)
+  * [Using props](B.02-Using-Props)
+  * [Making props](B.03-Making-Props)
+* Schedule]()
+  * [Using class times]()
+  * [Making class times]()
+* [Students]()
+  * [Using students]()
+  * [Making students]()
+* [Settings]()
 
 ## FAQs
 
