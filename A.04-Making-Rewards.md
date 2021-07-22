@@ -54,6 +54,15 @@ The remaining sections are for customizing the experience of your reward, and ar
 
 ⭐️ Picture Prizes ⭐️
 
+1. Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns. 
+2. Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
+3. Adding images: 
+   - Tap a plus sign.
+   - You can either upload your own covers from your device, or use the covers provided in the app.
+   - Thumbnail: Tap the covers on your reward until it looks the way you want it to. Tap the camera icon to save it.
+   - Preview your reward to make sure everything looks good.
+4. Tap "save" at the top and your reward is ready to use.
+
 ***
 
 ⭐️ Teacher vs. Student ⭐️
