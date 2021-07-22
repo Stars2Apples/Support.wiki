@@ -4,6 +4,8 @@ Rewards are little activities that help keep your student engaged during a lesso
 
 Different Rewards will appeal to different students based on what their needs, interests, and ages are, so it's important to find/make/use rewards that matter to your students.
 
+***
+
 ### ⭐️ Find a Star (FAS)
 
 Find a Star Rewards (or "FAS" Rewards) are the most common type of Reward. They are like a little treasure hunt. The goal is to find all 5 Stars.
