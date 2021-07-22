@@ -45,6 +45,9 @@ Some tips when using this reward:
 * Images can also be added onto the scene by tapping the image in the drawer that you want to use (which "selects" the image), and then tapping on the scene where you want to place the image. You can then deselect the image in the drawer by tapping on it again. You can also tap on a different image in the drawer to prepare to place that one instead.
 * You can place as many images onto the scene as you wish.
 * Once placed, you can pinch the image with two fingers to scale or rotate the image to the size and orientation that you wish. This makes for some fun interactions with students!
+* To remove an image already in the scene, drag it back into the drawer.
+
+![farm-mas](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/reward-mas-farm.gif)
 
 ### ⭐️ Matching Game
 
