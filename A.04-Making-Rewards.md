@@ -36,19 +36,19 @@ The remaining sections are for customizing the experience of your reward, and ar
 ***
 
 ⭐️ Find a Star ⭐️
-- Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns.
-- Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
-- Randomize images: if you turn this on, each time you open the reward, the stars and images behind the covers will be in a different spot. If you leave this off, your images will be in the same spot each time you open the reward. (Note: covers will not be affected if this option is on or off.)
-- Covers tab:
+1. Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns.
+2.  Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
+3.  Randomize images: if you turn this on, each time you open the reward, the stars and images behind the covers will be in a different spot. If you leave this off, your images will be in the same spot each time you open the reward. (Note: covers will not be affected if this option is on or off.)
+4. Covers tab:
    1.   Tap a plus sign.
    2.   You can either upload your own covers from your device, or use the covers provided in the app. 
-- Rewards tab: (These are the images hidden beneath the covers.) 
+5. Rewards tab: (These are the images hidden beneath the covers.) 
    1.   Tap a plus sign.
    2.   Upload images or gifs from your device.
    3.   To add stars you can either upload your own images, or use the stars provided by the app. (Tip: If you hold down on a reward, you can drag it to your desired location.)
    4.   Thumbnail: Tap the covers on your reward until it looks the way you want it to. Tap the camera icon to save it.
    5.   Preview your reward to make sure everything looks good.
-- Tap "save" at the top and your Find a Star reward is ready to use.
+6. Tap "save" at the top and your Find a Star reward is ready to use.
 
 ***
 
@@ -62,17 +62,26 @@ The remaining sections are for customizing the experience of your reward, and ar
 
 ⭐️ Make a Scene ⭐️
 
-- Rotate object when placed:  if you turn this on, your object's orientation will be randomized when you TAP it into the reward. If you want all of your items to stay upright, leave this off. (Note: when you DRAG AND DROP items they will always stay upright whether this option is on or off.)
-- Display image numbers: if you turn this on, it will number each item in your reward.
-- Sections: Add the number of sections you want. You may want more than one section if you are doing a reward similar to the "Make a Pizza" reward, which would allow you to create a section for cheese, meat, and so forth. If you are making a more simple reward like the "Farm Scene", then it may make more sense to keep it as one section.
-- Add the images you want in your reward. (Tip: use images with a transparent background to give your reward a nicer look.) 
-- Set Image Sizes: This button allows you to pre-set how large you want each image to be. Once the reward view is open, drag out each item and pinch with two fingers until the items are the size you want them to be. Tap "save sizes."
-
-Tap "save" and your Make a Scene reward is ready to use.
+1. Rotate object when placed:  if you turn this on, your object's orientation will be randomized when you TAP it into the reward. If you want all of your items to stay upright, leave this off. (Note: when you DRAG AND DROP items they will always stay upright whether this option is on or off.)
+2. Display image numbers: if you turn this on, it will number each item in your reward.
+3. Sections: Add the number of sections you want. You may want more than one section if you are doing a reward similar to the "Make a Pizza" reward, which would allow you to create a section for cheese, meat, and so forth. If you are making a more simple reward like the "Farm Scene", then it may make more sense to keep it as one section.
+4. Add the images you want in your reward. (Tip: use images with a transparent background to give your reward a nicer look.) 
+5. Set Image Sizes: This button allows you to pre-set how large you want each image to be. Once the reward view is open, drag out each item and pinch with two fingers until the items are the size you want them to be. Tap "save sizes."
+6. Tap "save" and your Make a Scene reward is ready to use.
 
 ***
 
 ⭐️ Matching Game ⭐️
+1. Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns. 
+2. Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
+3. Covers:
+   - Tap a plus sign.
+   - You can either upload your own covers from your device, or use the covers provided in the app. 
+4. Matches:
+   - "Matches are different images" option: turn this on if you want two different images to be matches. Leave this off if you want the same images to be matches. 
+   - Tap a plus sign to add your images.
+      •	If the "matches are different images" option is off, you'll only need to add each image once and each image will automatically duplicate when the reward is made.
+      •	If the "matches are different images" option is on, you'll need to upload each image for the reward. images on the same row will be paired as matches.
 
 ***
 
