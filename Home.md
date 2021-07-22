@@ -22,7 +22,7 @@ The following tutorial breaks down each section even further.
 
 ## Tutorial Table of Contents
 
-* [Rewards](https://github.com/Stars2Apples/Stars2Apples/wiki/01.01:-Rewards)
+* [Rewards](01.01:-Rewards)
   * [Types](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types)
     * [Find a Star](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#find-a-star-fas)
     * [Picture Prizes](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#picture-prizes-pp)
