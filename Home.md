@@ -23,16 +23,16 @@ The following tutorial breaks down each section even further.
 ## Tutorial Table of Contents
 
 * [Rewards](01.01:-Rewards)
-  * [Types](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types)
-    * [Find a Star](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#find-a-star-fas)
-    * [Picture Prizes](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#picture-prizes-pp)
-    * [Teacher vs. Student](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#teacher-vs-student-tvs)
-    * [Make a Scene](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#make-a-scene)
-    * [Matching Game](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#matching-game)
-    * [Picture Reveal](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#picture-reveal)
-    * [Tic Tac Toe](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#tic-tac-toe)
-    * [Physical](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#physical)
-  * Using rewards
+  * [Types](01.02:-Reward-Types)
+    * [Find a Star](01.02:-Reward-Types#find-a-star-fas)
+    * [Picture Prizes](01.02:-Reward-Types#picture-prizes-pp)
+    * [Teacher vs. Student](01.02:-Reward-Types#teacher-vs-student-tvs)
+    * [Make a Scene](01.02:-Reward-Types#make-a-scene)
+    * [Matching Game](01.02:-Reward-Types#matching-game)
+    * [Picture Reveal](01.02:-Reward-Types#picture-reveal)
+    * [Tic Tac Toe](01.02:-Reward-Types#tic-tac-toe)
+    * [Physical](01.02:-Reward-Types#physical)
+  * [How to use Rewards](01.03:-How-to-Use-Rewards)
   * Making rewards
 * Props
   * Using props
