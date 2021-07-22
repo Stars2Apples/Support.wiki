@@ -54,6 +54,8 @@ The remaining sections are for customizing the experience of your reward, and ar
 
 ⭐️ Picture Prizes ⭐️
 
+Picture Prizes are similar to "Find a Star" rewards, but there are no stars. The student is rewarded with pictures or gifs throughout the lesson. See the rewards in this app with the tag "Picture Prizes" for some examples. Tap the 'i' icon in any reward to read how to play.
+
 1. Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns. 
 2. Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
 3. Randomize images: if you turn this on, each time you open the reward, the stars and images behind the covers will be in a different spot. If you leave this off, your images will be in the same spot each time you open the reward. (Note: covers will not be affected if this option is on or off.)
@@ -70,6 +72,26 @@ The remaining sections are for customizing the experience of your reward, and ar
 ***
 
 ⭐️ Teacher vs. Student ⭐️
+
+These rewards are a competition between the teacher and student! Rewards can either be created using numbers where students and teachers compete for the highest score, or the rewards can be created using stars and apples (or other images) where the student gets a point when a star is found and the teacher gets a point when an apple is found. See the rewards in this app with the tag "Teacher vs Student" for some examples. Tap the “i’ icon in any reward to read how to play.
+
+1. Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns. 
+2. Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
+3. Randomize images: if you turn this on, each time you open the reward, the stars and images behind the covers will be in a different spot. If you leave this off, your images will be in the same spot each time you open the reward. (Note: covers will not be affected if this option is on or off.)
+4. Use Points: Turn this on if you plan to use pictures or gifs as your reward images and you want to also show points. You can leave this option off if your are making the reward with stars and apples, or you are only showing numbers as your reward images.
+5. Covers tab:
+   1.   Tap a plus sign.
+   2.   You can either upload your own covers from your device, or use the covers provided in the app. 
+6. Rewards tab: (These are the images hidden beneath the covers.) 
+   1.   Tap a plus sign.
+   2.   Upload images or gifs from your device. (Tip: If you hold down on a reward, you can drag it to your desired location.)
+   3.   Thumbnail: Tap the covers on your reward until it looks the way you want it to. Tap the camera icon to save it.
+   4.   Preview your reward to make sure everything looks good.
+7. Points tab: (Only shows up if "Use Points" is turned on.) 
+   1.   Tap a "0" and type the point amount you want for that reward image.
+   2.   Thumbnail: Tap the covers on your reward until it looks the way you want it to. Tap the camera icon to save it.
+   3.   Preview your reward to make sure everything looks good.
+8. Tap "save" at the top and your Teacher vs. Student reward is ready to use.
 
 ***
 
@@ -103,10 +125,10 @@ The remaining sections are for customizing the experience of your reward, and ar
 1. Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns. 
 2. Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
 3. Adding images: 
-   - Tap a plus sign.
-   - You can either upload your own covers from your device, or use the covers provided in the app.
-   - Thumbnail: Tap the covers on your reward until it looks the way you want it to. Tap the camera icon to save it.
-   - Preview your reward to make sure everything looks good.
+   1. Tap a plus sign.
+   2. You can either upload your own covers from your device, or use the covers provided in the app.
+   3. Thumbnail: Tap the covers on your reward until it looks the way you want it to. Tap the camera icon to save it.
+   4. Preview your reward to make sure everything looks good.
 4. Tap "save" at the top and your reward is ready to use.
 
 ***
@@ -116,6 +138,8 @@ The remaining sections are for customizing the experience of your reward, and ar
 ***
 
 ⭐️ Physical ⭐️
+
+You may have some physical rewards (rather than digital) that you would like to use in class with your students. You will see once you have created this reward that it will show up in your reward menu. This image is a reminder that you are using that reward, and you can pull out your physical reward to use for you student. The app will also keep track if you have used this reward for your students in the past.
 
 1. Tap the plus sign. Take a picture of your physical reward. (The thumbnail will automatically be created with this image.) 
 2. Tap "save" and your physical reward will be added to the app.
