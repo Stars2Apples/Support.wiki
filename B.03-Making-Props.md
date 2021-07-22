@@ -19,9 +19,9 @@ From here, you can begin filling out information by section:
    - The "Identity" section is where you enter information used to identify, sort, and find your Prop for use later.
    - "Category" is where this Prop will be located from within the main Props Screen.
    - "Tags" are searchable indexes that you can use to easily locate your Prop when searching. You can think of these as similar to Categories, in that you can use Tags to group Props together, however makes the most sense to you.
-
-1. Tap the plus sign. Take a picture of your Prop. (The thumbnail will automatically be created with this image.) 
-2. Tap "save" and your Prop will be added to the app.
+- Image
+   1. Tap the plus sign. Take a picture of your Prop. (The thumbnail will automatically be created with this image.) 
+   2. Tap "save" and your Prop will be added to the app.
 
 ## Important Notes
 - Images can be in the "jpg", "jpeg", "png", or "gif" format.
