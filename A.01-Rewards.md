@@ -4,14 +4,8 @@ Rewards are little activities that help keep your student engaged during a lesso
 
 Different Rewards will appeal to different students based on what their needs, interests, and ages are, so it's important to find/make/use rewards that matter to your students.
 
-## Reward Types
+Please visit each section for more information:
 
-## How to use Rewards
-
-### Whiteboard
-
-### Reset
-
-### Embedded Props
-
-## How to make Rewards
+* [Types](A.02-Reward-Types)
+* [Using Rewards](A.03-Using-Rewards)
+* [Making Rewards](A.04-Making-Rewards)
