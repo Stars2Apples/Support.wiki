@@ -16,13 +16,13 @@ Stars 2 Apples helps online ESL teachers stay organized and helps engage student
 * [Rewards](https://github.com/Stars2Apples/Stars2Apples/wiki/01.01:-Rewards)
   * [Types](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types)
     * [Find a Star](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#find-a-star-fas)
-    * [Picture Prizes](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#%EF%B8%8F-picture-prizes-pp-%EF%B8%8F)
-    * [Teacher vs. Student](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#%EF%B8%8F-teacher-vs-student-tvs-%EF%B8%8F)
-    * [Make a Scene](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#%EF%B8%8F-make-a-scene-%EF%B8%8F)
-    * [Matching Game](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#%EF%B8%8F-matching-game-%EF%B8%8F)
-    * [Picture Reveal](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#%EF%B8%8F-picture-reveal-%EF%B8%8F)
-    * [Tic Tac Toe](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#%EF%B8%8F-tic-tac-toe-%EF%B8%8F)
-    * [Physical](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#%EF%B8%8F-physical-%EF%B8%8F)
+    * [Picture Prizes](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#picture-prizes-pp)
+    * [Teacher vs. Student](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#teacher-vs-student-tvs)
+    * [Make a Scene](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#make-a-scene)
+    * [Matching Game](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#matching-game)
+    * [Picture Reveal](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#picture-reveal)
+    * [Tic Tac Toe](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#tic-tac-toe)
+    * [Physical](https://github.com/Stars2Apples/Support/wiki/01.02:-Reward-Types#physical)
   * Using rewards
   * Making rewards
 * Props
