@@ -104,6 +104,8 @@ The remaining sections are for customizing the experience of your reward, and ar
 
 ⭐️ Physical ⭐️
 
+1. Tap the plus sign. Take a picture of your physical reward. (The thumbnail will automatically be created with this image.) 
+2. Tap "save" and your physical reward will be added to the app.
 
 ## Important Notes
 - The sections other than "Info", "Identity", and "Thumbnail" are specific to the Template Type that you are using, so pay special attention to which Template Type you are using! (see [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types) for more information)
