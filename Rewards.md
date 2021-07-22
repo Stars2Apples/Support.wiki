@@ -65,6 +65,8 @@ You can take turns with the student trying to match images, or have the student 
 
 The most common way to use this reward is to have the student guess the picture as you play, but let your imagination run wild and use this reward type however you wish.
 
+![flowers-pr](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/reward-pr-flowers.gif)
+
 ### ⭐️ Tic Tac Toe
 
 "Tic Tac Toe" Rewards (or "TTT" Rewards) are basic Tic Tac Toe games, with the bonus you can use your own images in place of the "X" and the "O" for a more personalized, fun way to play.
@@ -72,6 +74,8 @@ The most common way to use this reward is to have the student guess the picture 
 For example, "Emojis TTT" lets you select an emoji in place of the "X" and the "O", that way it can be the "😎" and the "😍" emojis battling it out instead.
 
 Once 3 of the same icon/letter are placed in a row, a victor is declared!
+
+![emoji-ttt](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/reward-emoji-ttt.gif)
 
 ### ⭐️ Physical
 
