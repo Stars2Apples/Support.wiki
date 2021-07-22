@@ -18,7 +18,7 @@ At a time in the lesson of your choosing, you can allow the student to choose on
 
 FAS vary in how many images are laid out in the grid and how many stars each one has, but there cannot be more than 25 images, and there are usually 5 stars to find.
 
-![test](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/test.gif)
+![farm-fas](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/farm-fas.gif)
 
 ### ⭐️ Picture Prizes (PP)
 
