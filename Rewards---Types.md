@@ -6,7 +6,7 @@ Different Rewards will appeal to different students based on what their needs, i
 
 ***
 
-### ⭐️ Find a Star (FAS)
+### ⭐️ Find a Star (FAS) ⭐️
 
 Find a Star Rewards (or "FAS" Rewards) are the most common type of Reward. They are like a little treasure hunt. The goal is to find all 5 Stars.
 
@@ -22,7 +22,7 @@ FAS vary in how many images are laid out in the grid and how many stars each one
 
 ***
 
-### ⭐️ Picture Prizes (PP)
+### ⭐️ Picture Prizes (PP) ⭐️
 
 "Picture Prize" Rewards (or "PP" Rewards) are another grid-based reward, with the only major difference from FAS being that PP Rewards do not have any stars to find. The fun comes from simply turning over the covers to see what's underneath! You can think of this being similar to "collecting" items as a lesson progresses, which motivates the student to return to Stars 2 Apples to earn/collect every image in the set.
 
@@ -30,7 +30,7 @@ FAS vary in how many images are laid out in the grid and how many stars each one
 
 ***
 
-### ⭐️ Teacher vs. Student (TvS)
+### ⭐️ Teacher vs. Student (TvS) ⭐️
 
 "Teacher vs. Student" Rewards (or "TvS" Rewards) are another grid-based reward similar to FAS/PP, but instead of finding Stars, each Reward Image has a Point value associated to it!
 
@@ -40,7 +40,7 @@ As the game progresses, take turns selecting an image/cover with your student, a
 
 ***
 
-### ⭐️ Make a Scene
+### ⭐️ Make a Scene ⭐️
 
 "Make a Scene" Rewards (or "MAS" Rewards) allow your and/or the student to assemble a fun scene from the background and images provides.
 
@@ -57,7 +57,7 @@ Some tips when using this reward:
 
 ***
 
-### ⭐️ Matching Game
+### ⭐️ Matching Game ⭐️
 
 "Matching Game" Rewards (or "MG" Rewards) are another grid-based reward. As the name implies, this is a matching game where behind the covers there are reward images that you need to match (two of each reward image).
 
@@ -69,7 +69,7 @@ You can take turns with the student trying to match images, or have the student 
 
 ***
 
-### ⭐️ Picture Reveal
+### ⭐️ Picture Reveal ⭐️
 
 "Picture Reveal" Rewards (or "PR" Rewards) are another grid-based reward, except this time there's no reward images! The "reward" is the background picture, which you reveal gradually by tapping one cover at a time.
 
@@ -79,7 +79,7 @@ The most common way to use this reward is to have the student guess the picture 
 
 ***
 
-### ⭐️ Tic Tac Toe
+### ⭐️ Tic Tac Toe ⭐️
 
 "Tic Tac Toe" Rewards (or "TTT" Rewards) are basic Tic Tac Toe games, with the bonus you can use your own images in place of the "X" and the "O" for a more personalized, fun way to play.
 
@@ -91,7 +91,7 @@ Once 3 of the same icon/letter are placed in a row, a victor is declared!
 
 ***
 
-### ⭐️ Physical
+### ⭐️ Physical ⭐️
 
 "Physical" Rewards are essentially placeholders for if you have a physical, real-life reward you want to use instead of one of S2A's digital rewards. This reward is not an in-app activity, but rather a placeholder to aid you in your lesson planning.
 
