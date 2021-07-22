@@ -2,7 +2,7 @@
 
 Stars 2 Apples allows you to easily create custom Props. By making your own, you can have Props that are hyper-specific to the units your are teaching, and even add delight by including your students' favorite cartoon or video game characters.
 
-Creating Props is much more simple than creating a Reward, as a prop as its core is simply an image!
+Creating Props is much more straightforward than creating a Reward, as a prop as its core is simply an image!
 
 ## Getting Started
 
