@@ -16,7 +16,11 @@ From here, you can begin filling out information by section:
 
 - Info
    - The "Info" section contains basic information about your reward, such as the name and type.
-   - (For information on how each different Reward type works, see the page on [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types))
+   - Name: the name of the Reward.
+   - Template Type: the type for the Reward. (For information on how each different Reward type works, see the page on [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types))
+   - Background: the background for your reward, if you choose to have one.
+   - Orientation: select whether you want the reward to be viewed in the landscape or portrait orientation.
+   - Size: because Rewards tend to use many images and even GIFs, the size of the reward can easily become large. If a reward becomes too large, it can take a long time to open, and even crash your app with an "Out of Memory" error. This field is display-only and will tell you approximately how big the file size of your reward is getting so that be aware as you create it.
 - Identity
    - The "Identity" section is where you enter information used to identify, sort, and find your reward for use later.
    - "Category" is where this Reward will be located from within the main Rewards Screen.
@@ -49,6 +53,14 @@ The remaining sections are for customizing the experience of your reward, and ar
 ⭐️ Teacher vs. Student ⭐️
 
 ⭐️ Make a Scene ⭐️
+
+- Rotate object when placed:  if you turn this on, your object's orientation will be randomized when you TAP it into the reward. If you want all of your items to stay upright, leave this off. (Note: when you DRAG AND DROP items they will always stay upright whether this option is on or off.)
+- Display image numbers: if you turn this on, it will number each item in your reward.
+- Sections: Add the number of sections you want. You may want more than one section if you are doing a reward similar to the "Make a Pizza" reward, which would allow you to create a section for cheese, meat, and so forth. If you are making a more simple reward like the "Farm Scene", then it may make more sense to keep it as one section.
+- Add the images you want in your reward. (Tip: use images with a transparent background to give your reward a nicer look.) 
+- Set Image Sizes: This button allows you to pre-set how large you want each image to be. Once the reward view is open, drag out each item and pinch with two fingers until the items are the size you want them to be. Tap "save sizes."
+
+Tap "save" and your Make a Scene reward is ready to use.
 
 ⭐️ Matching Game ⭐️
 
