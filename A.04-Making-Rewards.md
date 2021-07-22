@@ -156,6 +156,9 @@ You may have some physical rewards (rather than digital) that you would like to 
 - Images can be in the "jpg", "jpeg", "png", or "gif" format.
    - "gif" formatted images will animate!
    - "png" formatted images (if the file is created correctly) support transparent backgrounds. This is especially useful for Make a Scene rewards, so that your characters/images looks like they are a part of the scene, instead of having a square background.
+- When using a grid-based reward (such as FAS, PR, TvS, or PP):
+   - For the "Covers" section you have the option of using a Coverset. Coversets are included with the App and allow you to quickly add covers to the entire grid.
+   - For the "Rewards" section you have the topic of Applying a Star. This option pulls up some included star assets for you to use in your reward for your convenience.
 - If you are ever lost or confused during the creation process, press on the "i" icon next to each Section header for a breakdown of what that section is for and how to use it.
 - Every field required to create a Reward is marked with a red _**(required)**_, so it's easy to spot your next piece of required information.
 
