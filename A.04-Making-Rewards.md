@@ -24,11 +24,6 @@ From here, you can begin filling out information by section:
    - For ease of use in identifying your Reward later, you need a Thumbnail. You can either take a "picture" of your Reward to use as the thumbnail within the Thumbnail Editor, or you can upload your own image instead. 
 
 _**Important Notes:**_ 
-- The remaining sections are specific to the Template Type that you are using, so pay special attention to which Template Type you are using!
+- The sections other than "Info", "Identity", and "Thumbnail" are specific to the Template Type that you are using, so pay special attention to which Template Type you are using! (see [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types) for more information)
 - If you are ever lost or confused during the creation process, press on the "i" icon next to each Section header for a breakdown of what that section is for and how to use it.
 - Every field required to create a Reward is marked with a red _**(required)**_, so it's easy to spot your next piece of required information.
-
-[Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types)
-
-
-
