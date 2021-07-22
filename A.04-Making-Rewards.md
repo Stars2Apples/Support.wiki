@@ -56,12 +56,16 @@ The remaining sections are for customizing the experience of your reward, and ar
 
 1. Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns. 
 2. Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
-3. Adding images: 
-   - Tap a plus sign.
-   - You can either upload your own covers from your device, or use the covers provided in the app.
-   - Thumbnail: Tap the covers on your reward until it looks the way you want it to. Tap the camera icon to save it.
-   - Preview your reward to make sure everything looks good.
-4. Tap "save" at the top and your reward is ready to use.
+3. Randomize images: if you turn this on, each time you open the reward, the stars and images behind the covers will be in a different spot. If you leave this off, your images will be in the same spot each time you open the reward. (Note: covers will not be affected if this option is on or off.)
+4. Covers tab:
+   1. Tap a plus sign.
+   2. You can either upload your own covers from your device, or use the covers provided in the app. 
+5. Rewards tab: (These are the images hidden beneath the covers.) 
+   1. Tap a plus sign.
+   2. Upload images or gifs from your device. (Tip: If you hold down on a reward, you can drag it to your desired location.)
+   3. Thumbnail: Tap the covers on your reward until it looks the way you want it to. Tap the camera icon to save it.
+   4. Preview your reward to make sure everything looks good.
+6. Tap "save" at the top and your Picture Prizes reward is ready to use.
 
 ***
 
@@ -84,17 +88,26 @@ The remaining sections are for customizing the experience of your reward, and ar
 1. Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns. 
 2. Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
 3. Covers:
-   - Tap a plus sign.
-   - You can either upload your own covers from your device, or use the covers provided in the app. 
+   1. Tap a plus sign.
+   2. You can either upload your own covers from your device, or use the covers provided in the app. 
 4. Matches:
-   - "Matches are different images" option: turn this on if you want two different images to be matches. Leave this off if you want the same images to be matches. 
-   - Tap a plus sign to add your images.
+   1. "Matches are different images" option: turn this on if you want two different images to be matches. Leave this off if you want the same images to be matches. 
+   2. Tap a plus sign to add your images.
        - If the "matches are different images" option is off, you'll only need to add each image once and each image will automatically duplicate when the reward is made.
        - If the "matches are different images" option is on, you'll need to upload each image for the reward. images on the same row will be paired as matches.
 
 ***
 
 ⭐️ Picture Reveal ⭐️
+
+1. Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns. 
+2. Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
+3. Adding images: 
+   - Tap a plus sign.
+   - You can either upload your own covers from your device, or use the covers provided in the app.
+   - Thumbnail: Tap the covers on your reward until it looks the way you want it to. Tap the camera icon to save it.
+   - Preview your reward to make sure everything looks good.
+4. Tap "save" at the top and your reward is ready to use.
 
 ***
 
