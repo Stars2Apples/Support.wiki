@@ -6,6 +6,8 @@ Stars 2 Apples allows you to easily create custom rewards. By making your own, y
 
 Creating Rewards aims to remain simple while also offering as much customization as possible to tailor the reward to your students.
 
+## Getting Started
+
 To create your own reward, get started by pressing the "+" button in the top-right of the Rewards Screen.
 
 ![Create Reward 1](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/rewards-create-1.gif)
@@ -22,6 +24,8 @@ From here, you can begin filling out information by section:
    - The remaining fields allow you to specify if this Reward is more for boys or girls, or more for older or younger kids. Stars 2 Apples uses this section to suggest Rewards for your student to use later on if you use the scheduling feature.
 - Thumbnail
    - For ease of use in identifying your Reward later, you need a Thumbnail. You can either take a "picture" of your Reward to use as the thumbnail within the Thumbnail Editor, or you can upload your own image instead. 
+
+## Per-Template Customization
 
 The remaining sections are for customizing the experience of your reward, and are specific to the Template Type:
 * Find a Star
