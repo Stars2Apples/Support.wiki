@@ -32,6 +32,18 @@ The remaining sections are for customizing the experience of your reward, and ar
    - Add the rows and columns to create the grid for your reward. For example, if you want 10 boxes: add 2 rows and 5 columns. If you want 12 boxes: add 3 rows and 4 columns.
    - Image Scale Type: "Aspect Fit" means the images won't be altered. "Aspect Fill" means it will automatically zoom into the image to fill the whole screen. Depending on your reward images, one option may look better than the other.
    - Randomize images: if you turn this on, each time you open the reward, the stars and images behind the covers will be in a different spot. If you leave this off, your images will be in the same spot each time you open the reward. (Note: covers will not be affected if this option is on or off.)
+   - Covers tab:
+      1.   Tap a plus sign.
+      2.   You can either upload your own covers from your device, or use the covers provided in the app. 
+   - Rewards tab: (These are the images hidden beneath the covers.) 
+      1.   Tap a plus sign.
+      2.   Upload images or gifs from your device.
+      3.   To add stars you can either upload your own images, or use the stars provided by the app. (Tip: If you hold down on a reward, you can drag it to your desired location.)
+      4.   Thumbnail: Tap the covers on your reward until it looks the way you want it to. Tap the camera icon to save it.
+      5.   Preview your reward to make sure everything looks good.
+   - Tap "save" at the top and your Find a Star reward is ready to use.
+
+
 * Picture Prizes
 * Teacher vs. Student
 * Make a Scene
