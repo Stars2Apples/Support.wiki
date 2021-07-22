@@ -32,6 +32,8 @@ FAS vary in how many images are laid out in the grid and how many stars each one
 
 As the game progresses, take turns selecting an image/cover with your student, and tally up your scores (you can use the Whiteboard feature to keep track). Whoever has more points after turning over all of the covers/images wins!
 
+![fruit-tvs](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/reward-tvs-fruit.gif)
+
 ### ⭐️ Make a Scene
 
 "Make a Scene" Rewards (or "MAS" Rewards) allow your and/or the student to assemble a fun scene from the background and images provides.
