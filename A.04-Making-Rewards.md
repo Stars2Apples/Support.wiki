@@ -135,6 +135,11 @@ These rewards are a competition between the teacher and student! Rewards can eit
 
 ⭐️ Tic Tac Toe ⭐️
 
+1. Tap the plus sign to add the images you want to use for your "X" and "O" in your Tic Tac Toe game. 
+2. Thumbnail: Tap your reward until it looks the way you want it to. Tap the camera icon to save it.
+3. Preview your reward to make sure everything looks good.
+4. Tap "save" at the top and your Tic Tac Toe reward is ready to use.
+
 ***
 
 ⭐️ Physical ⭐️
