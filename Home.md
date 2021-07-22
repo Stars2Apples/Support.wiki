@@ -37,7 +37,7 @@ The following tutorial breaks down each section even further.
 * [Props](B.01-Props)
   * [Using props](B.02-Using-Props)
   * [Making props](B.03-Making-Props)
-* Schedule]()
+* [Schedule]()
   * [Using class times]()
   * [Making class times]()
 * [Students]()
