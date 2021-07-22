@@ -60,6 +60,9 @@ The remaining sections are for customizing the experience of your reward, and ar
 
 ## Important Notes
 - The sections other than "Info", "Identity", and "Thumbnail" are specific to the Template Type that you are using, so pay special attention to which Template Type you are using! (see [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types) for more information)
+- Images can be in the "jpg", "jpeg", "png", or "gif" format.
+   - "gif" formatted images will animate!
+   - "png" formatted images (if the file is created correctly) support transparent backgrounds. This is especially useful for Make a Scene rewards, so that your characters/images looks like they are a part of the scene, instead of having a square background.
 - If you are ever lost or confused during the creation process, press on the "i" icon next to each Section header for a breakdown of what that section is for and how to use it.
 - Every field required to create a Reward is marked with a red _**(required)**_, so it's easy to spot your next piece of required information.
 
