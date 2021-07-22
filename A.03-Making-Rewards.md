@@ -1,6 +1,6 @@
 # ⭐️ How to make Rewards ⭐️
 
-(For information on how each different Reward type works, see the page on [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types))
+(For information on how each different Reward type works, see the page on [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.04-Reward-Types))
 
 Stars 2 Apples allows you to easily create custom rewards. By making your own, you can have Rewards that are hyper-specific to the units your are teaching, and even add delight by including your students' favorite cartoon or video game characters. 
 
@@ -17,7 +17,7 @@ From here, you can begin filling out information by section:
 - Info
    - The "Info" section contains basic information about your reward, such as the name and type.
    - Name: the name of the Reward.
-   - Template Type: the type for the Reward. (For information on how each different Reward type works, see the page on [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types))
+   - Template Type: the type for the Reward. (For information on how each different Reward type works, see the page on [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.04-Reward-Types))
    - Background: the background for your reward, if you choose to have one.
    - Orientation: select whether you want the reward to be viewed in the landscape or portrait orientation.
    - Size: because Rewards tend to use many images and even GIFs, the size of the reward can easily become large. If a reward becomes too large, it can take a long time to open, and even crash your app with an "Out of Memory" error. This field is display-only and will tell you approximately how big the file size of your reward is getting so that be aware as you create it.
@@ -152,7 +152,7 @@ You may have some physical rewards (rather than digital) that you would like to 
 ***
 
 ## Important Notes
-- The sections other than "Info", "Identity", and "Thumbnail" are specific to the Template Type that you are using, so pay special attention to which Template Type you are using! (see [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types) for more information)
+- The sections other than "Info", "Identity", and "Thumbnail" are specific to the Template Type that you are using, so pay special attention to which Template Type you are using! (see [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.04-Reward-Types) for more information)
 - Images can be in the "jpg", "jpeg", "png", or "gif" format.
    - "gif" formatted images will animate!
    - "png" formatted images (if the file is created correctly) support transparent backgrounds. This is especially useful for Make a Scene rewards, so that your characters/images looks like they are a part of the scene, instead of having a square background.
