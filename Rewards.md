@@ -55,7 +55,9 @@ Some tips when using this reward:
 
 For each turn, choose a cover (the image will be revealed), and then choose a second cover (the second image will be revealed). If the two images are a match, a check mark will appear and the two images will disappear! If the images are not a match, an x will appear and the images will get covered again. Continue to play until all matches are found!
 
-You can take turns with the student trying to match images, or have the student match images on their own
+You can take turns with the student trying to match images, or have the student match images on their own.
+
+![pets-match](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/reward-mg-pets.gif)
 
 ### ⭐️ Picture Reveal
 
