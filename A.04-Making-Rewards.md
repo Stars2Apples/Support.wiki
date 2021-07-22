@@ -14,9 +14,19 @@ From here, you can begin filling out information by section:
 
 - Info
    - The "Info" section contains basic information about your reward, such as the name and type.
-   - (For information on how each different Reward type works, see the page on [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types)) 
+   - (For information on how each different Reward type works, see the page on [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types))
+- Identity
+   - The "Identity" section is where you enter information used to identify, sort, and find your reward for use later.
+   - "Category" is where this Reward will be located from within the main Rewards Screen.
+   - "Tags" are searchable indexes that you can use to easily locate your reward when searching. You can think of these as similar to Categories, in that you can use Tags to group Rewards together, however makes the most sense to you.
+   - The remaining fields allow you to specify if this Reward is more for boys or girls, or more for older or younger kids. Stars 2 Apples uses this section to suggest Rewards for your student to use later on if you use the scheduling feature.
+- Thumbnail
+   - For ease of use in identifying your Reward later, you need a Thumbnail. You can either take a "picture" of your Reward to use as the thumbnail within the Thumbnail Editor, or you can upload your own image instead. 
 
-Every field required to create a Reward is marked with a red _**(required)**_, so it's easy to spot your next piece of required information.
+_**Important Notes:**_ 
+- The remaining sections are specific to the Template Type that you are using, so pay special attention to which Template Type you are using!
+- If you are ever lost or confused during the creation process, press on the "i" icon next to each Section header for a breakdown of what that section is for and how to use it.
+- Every field required to create a Reward is marked with a red _**(required)**_, so it's easy to spot your next piece of required information.
 
 [Reward Types](https://github.com/Stars2Apples/Support/wiki/A.02-Reward-Types)
 
