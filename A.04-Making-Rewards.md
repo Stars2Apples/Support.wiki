@@ -80,8 +80,8 @@ The remaining sections are for customizing the experience of your reward, and ar
 4. Matches:
    - "Matches are different images" option: turn this on if you want two different images to be matches. Leave this off if you want the same images to be matches. 
    - Tap a plus sign to add your images.
-      •	If the "matches are different images" option is off, you'll only need to add each image once and each image will automatically duplicate when the reward is made.
-      •	If the "matches are different images" option is on, you'll need to upload each image for the reward. images on the same row will be paired as matches.
+       - If the "matches are different images" option is off, you'll only need to add each image once and each image will automatically duplicate when the reward is made.
+       - If the "matches are different images" option is on, you'll need to upload each image for the reward. images on the same row will be paired as matches.
 
 ***
 
