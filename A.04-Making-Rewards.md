@@ -45,11 +45,17 @@ The remaining sections are for customizing the experience of your reward, and ar
 - Tap "save" at the top and your Find a Star reward is ready to use.
 
 ⭐️ Picture Prizes ⭐️
+
 ⭐️ Teacher vs. Student ⭐️
+
 ⭐️ Make a Scene ⭐️
+
 ⭐️ Matching Game ⭐️
+
 ⭐️ Picture Reveal ⭐️
+
 ⭐️ Tic Tac Toe ⭐️
+
 ⭐️ Physical ⭐️
 
 ## Important Notes
