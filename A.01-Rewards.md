@@ -6,6 +6,6 @@ Different Rewards will appeal to different students based on what their needs, i
 
 Please visit each section for more information:
 
-* [Types](A.02-Reward-Types)
-* [Using Rewards](A.03-Using-Rewards)
-* [Making Rewards](A.04-Making-Rewards)
+* [Using Rewards](A.02-Using-Rewards)
+* [Making Rewards](A.03-Making-Rewards)
+* [Types](A.04-Reward-Types)
