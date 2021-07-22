@@ -33,7 +33,7 @@ The following tutorial breaks down each section even further.
     * [Tic Tac Toe](wiki/01.02:-Reward-Types#tic-tac-toe)
     * [Physical](wiki/01.02:-Reward-Types#physical)
   * [How to use Rewards](wiki/01.03:-How-to-Use-Rewards)
-  * [Making rewards](wiki/01.03)
+  * [Making rewards](wiki/01.03:-How-to-Use-Rewards)
 * Props
   * Using props
   * Making props
