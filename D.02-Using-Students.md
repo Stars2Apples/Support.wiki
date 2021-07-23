@@ -17,3 +17,9 @@ You can find your Students in the second to rightmost tab along the bottom of th
 To view/edit information about the Student, simply tab on the Student. You can also press and hold on the Student thumbnail to bring up a context menu that provides the option to Edit or Delete, similar to the Rewards/Props context menus.
 
 ![Students Screen Context Menu](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/students-screen-3.png)
+
+## Additional Student Info
+
+Once a student is created, you can enter the student's page to add Notes about the student, or view their previously linked rewards from the [Scheduling feature.](C.01-Schedules) You can also manually enter a Reward into this list if you wish.
+
+![Students Screen Context Menu](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/students-screen-4.gif)
