@@ -20,7 +20,7 @@ The app is organized into the following 5 sections, displayed as Tabs along the 
 
 The following tutorial breaks down each section even further.
 
-## Tutorial Table of Contents
+## Tutorial
 
 * [Rewards](A.01-Rewards)
   * [Using Rewards](A.02-Using-Rewards)
