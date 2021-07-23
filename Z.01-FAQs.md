@@ -2,7 +2,7 @@
 
 ***
 
-### Q: I have paid for the app already, and when I attempt to download the app on another device, it looks like I need to purchase the app again. Do I really have to purchase it again?
+### Q: I have paid for the app already, and when I go to download the app on another device, it looks like I need to purchase the app again. Do I really have to purchase it again?
 
 A: No!
 
