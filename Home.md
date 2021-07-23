@@ -17,14 +17,16 @@ The app (and wiki) are organized into the following 5 sections, displayed as Tab
 * **Settings**
    * Customize your experience by changing the App Icon, increasing the thumbnail size, whether to display the Rewards/Props screens in collection form or list form, and more.
 
+***
+
+Please view the Table of Contents on the side (or below if on mobile) to view different parts of the Wiki/Tutorial.
+
 ## Quick Links
 
-Please view the Table of Contents on the side (or below if on mobile) to view different parts of the Wiki.
 - [FAQs](Z.01-FAQs)
-- App Tutorial
-   * [Rewards](A.01-Rewards)
-   * [Props](B.01-Props)
-   * [Schedules](C.01-Schedules)
-   * [Students](D.01-Students)
-   * [Settings](E.01-Settings)
+- [Tutorial/Rewards](A.01-Rewards)
+- [Tutorial/Props](B.01-Props)
+- [Tutorial/Schedules](C.01-Schedules)
+- [Tutorial/Students](D.01-Students)
+- [Tutorial/Settings](E.01-Settings)
 
