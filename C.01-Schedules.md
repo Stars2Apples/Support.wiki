@@ -1,6 +1,10 @@
 # 🗓 Schedules 🗓
 
-Schedules allow you to track _**who**_, _**when**_, and _**what rewards/props**_ for a given lesson.
+Schedules allow you to track
+1. _**who**_
+2. _**when**_
+3. _**what rewards/props**_
+for a given lesson.
 
 Please visit each section for more information:
 
