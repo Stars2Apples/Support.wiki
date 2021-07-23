@@ -25,7 +25,7 @@ The following tutorial breaks down each section even further.
 * [Rewards](A.01-Rewards)
   * [Using Rewards](A.02-Using-Rewards)
   * [Making Rewards](A.03-Making-Rewards)
-  * [Types](A.02-Reward-Types)
+  * [Reward Types](A.04-Reward-Types)
     * [Find a Star](A.04-Reward-Types#find-a-star-fas)
     * [Picture Prizes](A.04-Reward-Types#picture-prizes-pp)
     * [Teacher vs. Student](A.04-Reward-Types#teacher-vs-student-tvs)
