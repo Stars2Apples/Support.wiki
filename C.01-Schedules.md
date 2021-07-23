@@ -1,9 +1,9 @@
 # 🗓 Schedules 🗓
 
 Schedules allow you to track
-1. _**who**_
+1. _**who (Students)**_
 2. _**when**_
-3. _**what rewards/props**_
+3. _**what (Rewards/Props)**_
 
 for a given lesson.
 
