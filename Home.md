@@ -45,26 +45,3 @@ The following tutorial breaks down each section even further.
   * [Using Students](D.02-Using-Students)
   * [Making Students](D.03-Making-Students)
 * [Settings](E.01-Settings)
-
-***
-
-## FAQs
-
-***
-
-### Q: I have paid for the app already, and when I attempt to download the app on another device, it looks like I need to purchase the app again. Do I really have to purchase it again?
-No!
-
-***
-
-### Q: Download multiple times on diff devices / pay again?
-
-***
-
-### Q: Data carrying over from phone to phone
-
-***
-
-### Q: I accidentally hid a reward/prop I want back, how do I get it back?
-
-***
