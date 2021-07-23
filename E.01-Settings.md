@@ -6,8 +6,8 @@ Stars 2 Apples provides some basic user settings to enhance and customize your e
 
 Here is a light breakdown of each included setting:
 1. Change App Icon
-   - Allows you to select from one of our included App Icons. This has no impact on functionality and is only here for fun 🙂 
-   - "Old School" is what our Icon used to before we too succumbed to Flat Design principles 🙃
+   - Allows you to select from one of our included App Icons. This has no impact on functionality and is only here for fun!
+   - "Old School" is what our Icon used to look like before we too succumbed to Flat Design principles 🙃
 2. Larger Thumbnail Size
    - When enabled, this increases the Thumbnail size for Rewards/Props on their respective screens. Useful if you want to be able to see more of the thumbnail when searching for your next Reward/Prop. See the following screenshots for a comparison.
 
