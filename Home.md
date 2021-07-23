@@ -23,10 +23,12 @@ Please view the Table of Contents on the side (or below if on mobile) to view di
 
 ## Quick Links
 
-- [FAQs](Z.01-FAQs)
-- [Tutorial/Rewards](A.01-Rewards)
-- [Tutorial/Props](B.01-Props)
-- [Tutorial/Schedules](C.01-Schedules)
-- [Tutorial/Students](D.01-Students)
-- [Tutorial/Settings](E.01-Settings)
+- [Wiki/FAQs](Z.01-FAQs)
+- [Reporting a Bug or Requesting a feature/enhancement](https://github.com/Stars2Apples/Support/issues)
+- [Checking the roadmap](https://github.com/Stars2Apples/Support/projects/4)
+- [Wiki/Rewards](A.01-Rewards)
+- [Wiki/Props](B.01-Props)
+- [Wiki/Schedules](C.01-Schedules)
+- [Wiki/Students](D.01-Students)
+- [Wiki/Settings](E.01-Settings)
 
