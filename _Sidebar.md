@@ -8,7 +8,7 @@
    * [Props](B.01-Props)
      * [Using Props](B.02-Using-Props)
      * [Making Props](B.03-Making-Props)
-   * [Schedule](C.01-Schedules)
+   * [Schedules](C.01-Schedules)
      * [Using a Schedule](C.02-Using-a-Schedule)
      * [Making a Schedule](C.03-Making-a-Schedule)
    * [Students](D.01-Students)
