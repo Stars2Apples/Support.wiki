@@ -48,3 +48,4 @@ The following tutorial breaks down each section even further.
 
 * Download multiple times on diff devices / pay again?
 * Data carrying over from phone to phone
+* I accidentally hid a reward/prop I want back, how do I get it back?
