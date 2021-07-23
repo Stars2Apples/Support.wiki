@@ -15,5 +15,3 @@ Days that have Class Times on them display a dot below the number of the day, so
 Once you have Class Times lined up and it's time to teach your lesson, go to the Schedule Screen and select the Schedule item that you previously made for your Student at the correct time. It will open immediately to the Reward you previously selected for them, and also gives you quick access to your previously selected props!
 
 ![Props from Class Screen](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/rewards-screen-9.gif)
-
-(see [using embedded props](A.02-Using-Rewards#embedded-props) for sightly more information)
