@@ -161,6 +161,7 @@ You may have some physical rewards (rather than digital) that you would like to 
    - For the "Rewards" section you have the topic of Applying a Star. This option pulls up some included star assets for you to use in your reward for your convenience.
 - If you are ever lost or confused during the creation process, press on the "i" icon next to each Section header for a breakdown of what that section is for and how to use it.
 - Every field required to create a Reward is marked with a red _**(required)**_, so it's easy to spot your next piece of required information.
+- You can create your own Categories and Tags from within the Categories and Tags screens (when clicking on the Categories and Tags sections)
 
 ***
 
