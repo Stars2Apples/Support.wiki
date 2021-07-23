@@ -11,6 +11,8 @@ All students are available within this single view, organized into a single "Cla
 
 ![Classrooms Screen View](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/students-screen-2.gif)
 
+## Editing/Deleting your Students
+
 To view/edit information about the Student, simply tab on the Student. You can also press and hold on the Student thumbnail to bring up a context menu that provides the option to Edit or Delete, similar to the Rewards/Props context menus.
 
 ![Students Screen Context Menu](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/students-screen-3.png)
