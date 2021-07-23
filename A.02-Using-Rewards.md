@@ -39,6 +39,8 @@ When you have students entered in the app, and you use the Scheduling feature, t
 
 For more information on Students, see the [Students Page.](tbd)
 
+***
+
 ## When inside the Rewards screen
 
 Once you display the reward, it's time to engage the student. This is where the fun is! Each reward is different, but from searching for stars in an FAS, or creating a scene with MAS, or playing a game like Tic Tac Toe, this is where the real magic of Stars 2 Apples happens. 
