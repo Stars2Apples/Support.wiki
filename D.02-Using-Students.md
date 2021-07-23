@@ -1,4 +1,3 @@
-
 # 🧒 How to use Students 🧒
 
 ## Accessing your Students
