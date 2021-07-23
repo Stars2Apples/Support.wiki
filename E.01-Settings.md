@@ -1,6 +1,10 @@
 # ⚙️ Settings ⚙️
 
-Stars 2 Apples provides some basic user settings to enhance and customize your experience. Here is a light breakdown of each included setting:
+Stars 2 Apples provides some basic user settings to enhance and customize your experience.
+
+![Small Thumbnail Setting](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/settings-screen-0.png)
+
+Here is a light breakdown of each included setting:
 1. Change App Icon
    - Allows you to select from one of our included App Icons. This has no impact on functionality and is only here for fun 🙂 
    - "Old School" is what our Icon used to before we too succumbed to Flat Design principles 🙃
@@ -24,3 +28,8 @@ Stars 2 Apples provides some basic user settings to enhance and customize your e
 5. Reset Default Rewards/Props
    - Most of the time, the Rewards/Props that are built into Stars 2 Apples work well. Sometimes however there is a need to "reset" these built-in Rewards/Props. This can be because you updated some of the "Identity" information and now want to reset it to defaults, or perhaps because of a bad iPhone/iPad transfer (or because the app was quit during initialization), none of the images for these built-in Rewards/Props are showing up anymore. Pressing this button should take care of all of those scenarios.
    - Note that this only works for built-in Rewards/Props, not custom Rewards/Props you yourself have created.
+
+At the bottom of the screen also is the Version number of the app (displaying here as `1.5`), copyright info, and a link to our privacy policy (TL:DR; we don't collect any personally identifiable information).
+
+![Small Thumbnail Setting](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/settings-screen-0.png)
+
