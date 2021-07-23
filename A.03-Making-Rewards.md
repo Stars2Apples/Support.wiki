@@ -163,3 +163,14 @@ You may have some physical rewards (rather than digital) that you would like to 
 - Every field required to create a Reward is marked with a red _**(required)**_, so it's easy to spot your next piece of required information.
 
 
+***
+
+## Editing/Removing Rewards
+
+To edit or remote an existing reward, press and hold on the Reward to bring up a context menu.
+
+If the Reward came with the app, then you will be given the option to edit some of the "Identity" information to better suit your workflow.
+
+If the Reward is a Custom Reward, then you have full control over editing any of the information about the Reward, and also have the option to delete it.
+
+![Editing/Deleting Rewards](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/rewards-create-2.gif)
