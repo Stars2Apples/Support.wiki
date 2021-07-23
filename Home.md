@@ -5,9 +5,6 @@
   <em>Stars 2 Apples helps online ESL teachers stay organized and helps engage students with exciting rewards and props.</em>
 </p>
 
-👷‍♂️ Just testing stuff right now. Expect more here in the future! 👷‍♂️
-
-
 The app (and wiki) are organized into the following 5 sections, displayed as Tabs along the bottom of the screen:
 * **Rewards**
    * Motivate your students by rewarding them with fun rewards right from your phone or tablet. You can easily create your own rewards within the app and share them with others.
