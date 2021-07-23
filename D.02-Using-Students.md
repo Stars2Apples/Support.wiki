@@ -7,6 +7,8 @@ You can find your Students in the second to rightmost tab along the bottom of th
 
 ![Students Screen View](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/students-screen-1.png)
 
+## Classrooms
+
 All students are available within this single view, organized into a single "Classroom", titled "My First Classroom". "Classrooms" in Stars 2 Apples are simply groupings of students. Though a single Classroom will fit most teachers' needs, you are fully enabled to create other "Classrooms" if you want to group students together differently. 
 
 ![Classrooms Screen View](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/students-screen-2.gif)
