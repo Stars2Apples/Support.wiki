@@ -10,10 +10,6 @@ It only looks like you need to, and it's a weird little thing about the App Stor
 
 ***
 
-### Q: Download multiple times on diff devices / pay again?
-
-***
-
 ### Q: Data carrying over from phone to phone
 
 ***
