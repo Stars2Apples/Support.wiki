@@ -19,6 +19,8 @@ The app (and wiki) are organized into the following 5 sections, displayed as Tab
 
 The following tutorial breaks down each section even further.
 
+***
+
 ## Tutorial
 
 * [Rewards](A.01-Rewards)
@@ -43,6 +45,8 @@ The following tutorial breaks down each section even further.
   * [Using Students](D.02-Using-Students)
   * [Making Students](D.03-Making-Students)
 * [Settings](E.01-Settings)
+
+***
 
 ## FAQs
 
