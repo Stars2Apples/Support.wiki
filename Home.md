@@ -20,4 +20,10 @@ The app (and wiki) are organized into the following 5 sections, displayed as Tab
 Please view the Table of Contents on the side (or below if on mobile) to view different parts of the Wiki.
 
 ## Quick Links
+- App Tutorial
+   * [Rewards](A.01-Rewards)
+   * [Props](B.01-Props)
+   * [Schedules](C.01-Schedules)
+   * [Students](D.01-Students)
+   * [Settings](E.01-Settings)
 - [FAQs](Z.01-FAQs)
