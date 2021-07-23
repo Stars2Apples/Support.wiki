@@ -29,7 +29,7 @@ If you have a schedule prepared, and you have selected a Reward to be a part of 
 
 ![Rewards from Class Time](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/rewards-screen-3.gif)
 
-For more information on Schedules, see the [Schedules Page.](tbd)
+For more information on Schedules, see the [Schedules Page.](C.01-Schedules)
 
 ### From an existing Student's page
 
@@ -83,7 +83,7 @@ As a bonus, if you use the scheduling feature, then it allows you to bundle Prop
 
 ![Props from Class Screen](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/rewards-screen-9.gif)
 
-For more information on Schedules, see the [Schedules Page.](tbd)
+For more information on Schedules, see the [Schedules Page.](C.01-Schedules)
 
 ***
 
