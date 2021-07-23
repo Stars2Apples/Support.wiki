@@ -162,7 +162,6 @@ You may have some physical rewards (rather than digital) that you would like to 
 - If you are ever lost or confused during the creation process, press on the "i" icon next to each Section header for a breakdown of what that section is for and how to use it.
 - Every field required to create a Reward is marked with a red _**(required)**_, so it's easy to spot your next piece of required information.
 
-
 ***
 
 ## Editing/Removing Rewards
