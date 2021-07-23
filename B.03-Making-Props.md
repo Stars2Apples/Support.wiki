@@ -8,7 +8,7 @@ Creating Props is much more straightforward than creating a Reward, as a prop as
 
 To create your own Prop, get started by pressing the "+" button in the top-right of the Props Screen.
 
-![Create Props](main/assets/https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/props-create-1.gif)
+![Create Props](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/props-create-1.gif)
 
 From here, you can begin filling out information by section:
 
