@@ -1,6 +1,6 @@
 [Home](Home)
 
-Tutorial
+Tutorial:
 * [Rewards](A.01-Rewards)
   * [Using Rewards](A.02-Using-Rewards)
   * [Making Rewards](A.03-Making-Rewards)
