@@ -1,4 +1,4 @@
-[Home](/wiki)
+[Home](Home)
 
 Tutorial
 * [Rewards](A.01-Rewards)
