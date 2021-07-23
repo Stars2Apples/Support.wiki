@@ -13,7 +13,7 @@ There are 3 ways to enter a Reward:
 
 To jump into any Reward, first navigate to the Rewards screen (the leftmost tab along the bottom of the screen). Once there, you'll see many Rewards laid out in a collection, sorted by Category. 
 
-![Rewards Screen View](https://raw.githubusercontent.com/Stars2Apples/S2A-Public-Assets/main/rewards-screen-1.gif)
+![Rewards Screen View](https://raw.githubusercontent.com/Stars2Apples/Support/main/assets/rewards-screen-1.gif)
 
 Rewards are organized by **_Categories._** Categories group Rewards together.
 
