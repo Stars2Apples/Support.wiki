@@ -36,13 +36,13 @@ The following tutorial breaks down each section even further.
 * [Props](B.01-Props)
   * [Using props](B.02-Using-Props)
   * [Making props](B.03-Making-Props)
-* [Schedule]()
-  * [Using class times]()
-  * [Making class times]()
-* [Students]()
-  * [Using students]()
-  * [Making students]()
-* [Settings]()
+* [Schedule](C.01-Schedules)
+  * [Using a Schedule](C.02-Using-a-Schedule)
+  * [Making a Schedule](C.03-Making-a-Schedule)
+* [Students](D.01-Students)
+  * [Using Students](D.02-Using-Students)
+  * [Making Students](D.03-Making-Students)
+* [Settings](E.01-Settings)
 
 ## FAQs
 
