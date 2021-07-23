@@ -15,4 +15,4 @@
      * [Using Students](D.02-Using-Students)
      * [Making Students](D.03-Making-Students)
    * [Settings](E.01-Settings)
-- FAQs
+- [FAQs](Z.01-FAQs)
