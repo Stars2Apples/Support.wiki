@@ -2,8 +2,8 @@
 
 Schedules allow you to track
 1. _**who (Students)**_
-2. _**when**_
-3. _**what (Rewards/Props)**_
+2. _**what (Rewards/Props)**_
+3. _**when**_
 
 for a given lesson.
 
